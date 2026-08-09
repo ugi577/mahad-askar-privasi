@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi — Mahad Al-Askar</title>
+<style>
+  :root{
+    --ink:#0d2a21; --ink-soft:#4a5f56; --line:#dfe5e0;
+    --bg:#f7f5f0; --card:#fff; --accent:#0b6b4a; --gold:#a8853f;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.7; font-size:16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:32px 20px 80px}
+  header{border-bottom:2px solid var(--accent); padding-bottom:20px; margin-bottom:28px}
+  .brand{font-size:13px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold); font-weight:600; margin-bottom:6px}
+  h1{font-size:28px; margin:0 0 6px; line-height:1.25}
+  .meta{font-size:14px; color:var(--ink-soft)}
+  nav{display:flex; gap:8px; margin:24px 0 32px; flex-wrap:wrap}
+  nav button{
+    font:inherit; font-size:14px; font-weight:600; cursor:pointer;
+    padding:9px 18px; border-radius:999px; border:1px solid var(--line);
+    background:var(--card); color:var(--ink-soft); transition:.15s;
+  }
+  nav button:hover{border-color:var(--accent); color:var(--accent)}
+  nav button[aria-selected="true"]{background:var(--accent); color:#fff; border-color:var(--accent)}
+  section[hidden]{display:none}
+  h2{font-size:19px; margin:34px 0 10px; padding-top:4px}
+  h2:first-of-type{margin-top:8px}
+  h3{font-size:16px; margin:22px 0 8px; color:var(--accent)}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px; padding-inline-start:22px}
+  li{margin-bottom:7px}
+  .box{
+    background:var(--card); border:1px solid var(--line); border-inline-start:3px solid var(--accent);
+    padding:16px 18px; border-radius:8px; margin:18px 0;
+  }
+  .box.warn{border-inline-start-color:var(--gold)}
+  .box p:last-child{margin-bottom:0}
+  strong{font-weight:650}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--line);
+    font-size:14px; color:var(--ink-soft)}
+  [dir="rtl"]{
+    font-family:"Segoe UI","Noto Naskh Arabic","Traditional Arabic",Tahoma,serif;
+    font-size:17px; line-height:2;
+  }
+  [dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{line-height:1.6}
+  code{background:#eef1ec; padding:1px 6px; border-radius:4px; font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Mahad Al-Askar</div>
+  <h1 id="ttl">Kebijakan Privasi</h1>
+  <div class="meta" id="mta">Versi 1.0.0 &middot; Berlaku 9 Agustus 2026</div>
+</header>
+
+<nav role="tablist">
+  <button role="tab" aria-selected="true"  data-l="id">Bahasa Indonesia</button>
+  <button role="tab" aria-selected="false" data-l="en">English</button>
+  <button role="tab" aria-selected="false" data-l="ar">العربية</button>
+</nav>
+
+<!-- ══════════════════ INDONESIA ══════════════════ -->
+<section id="id" dir="ltr">
+
+<div class="box">
+<p><strong>Ringkasnya:</strong> Seluruh data Anda tersimpan di perangkat Anda sendiri.
+Kami tidak memiliki server, tidak menerima data Anda, dan tidak dapat mengaksesnya.
+Aplikasi ini tidak memuat iklan maupun pelacak.</p>
+</div>
+
+<h2>1. Siapa kami</h2>
+<p>Aplikasi <strong>Mahad Al-Askar</strong> dikembangkan dan diterbitkan oleh
+<strong>AhmadBS</strong>. Dokumen ini menjelaskan bagaimana aplikasi memperlakukan data.</p>
+
+<h2>2. Kedudukan pengembang dan lembaga</h2>
+<p>Aplikasi ini adalah alat bantu administrasi yang dipasang dan dijalankan sepenuhnya
+di perangkat lembaga pengguna. Lembaga (pesantren, madrasah, atau sejenisnya) yang
+memasukkan dan menyimpan data santri berkedudukan sebagai
+<strong>Pengendali Data Pribadi</strong> atas data tersebut.</p>
+<p>Pengembang <strong>tidak pernah menerima, menyimpan, mengakses, maupun memproses</strong>
+data santri dalam bentuk apa pun. Secara teknis pengembang tidak memiliki sarana untuk
+melakukannya, karena tidak ada server yang menampung data aplikasi ini.</p>
+
+<h2>3. Data yang disimpan aplikasi</h2>
+<p>Data berikut dimasukkan oleh pengguna dan disimpan <strong>hanya di dalam perangkat</strong>:</p>
+<h3>Data santri</h3>
+<ul>
+  <li>Nama, nomor induk santri, jenis kelamin</li>
+  <li>Tempat dan tanggal lahir, alamat</li>
+  <li><strong>Nomor Induk Kependudukan (NIK)</strong> — bersifat opsional, diisi bila lembaga membutuhkannya untuk keperluan administrasi resmi</li>
+  <li>Nama orang tua atau wali serta nomor telepon</li>
+  <li>Foto santri, bila diunggah</li>
+</ul>
+<h3>Data kegiatan dan administrasi</h3>
+<ul>
+  <li>Catatan hafalan, kehadiran, dan pembinaan</li>
+  <li>Tagihan dan pembayaran syahriah, buku kas, foto nota</li>
+  <li>Dokumen dan berkas yang diunggah pengguna</li>
+</ul>
+
+<div class="box warn">
+<p><strong>Data anak di bawah umur.</strong> Sebagian data yang dikelola aplikasi ini
+adalah data anak. Lembaga pengguna bertanggung jawab memperoleh persetujuan orang tua
+atau wali sesuai peraturan yang berlaku, termasuk Undang-Undang Perlindungan Data
+Pribadi, serta membatasi akses data — terutama NIK — hanya kepada petugas yang berwenang.</p>
+</div>
+
+<h2>4. Lokasi perangkat</h2>
+<p>Aplikasi meminta izin lokasi perkiraan (<code>ACCESS_COARSE_LOCATION</code>) untuk
+menghitung jadwal salat dan arah kiblat. Lokasi digunakan seketika untuk perhitungan
+tersebut, <strong>tidak disimpan, tidak dicatat, dan tidak dikirim ke mana pun</strong>.
+Izin ini boleh ditolak; koordinat dapat dimasukkan secara manual dan seluruh fungsi tetap berjalan.</p>
+
+<h2>5. Sambungan jaringan</h2>
+<p>Aplikasi dirancang untuk bekerja tanpa internet. Jaringan hanya digunakan untuk:</p>
+<ul>
+  <li><strong>Google Drive Sync</strong> — hanya bila pengguna menyalakannya sendiri.
+      Data disalin ke akun Google Drive milik pengguna. Berlaku kebijakan privasi Google
+      untuk penyimpanan tersebut. Pengembang tidak memiliki akses ke berkas itu.</li>
+  <li><strong>Halaman mushaf</strong> — gambar halaman Al-Qur'an diambil dari layanan
+      distribusi konten. Permintaan ini bersifat baca saja; tidak ada data pengguna yang dikirim.</li>
+</ul>
+<p>Aplikasi <strong>tidak memuat</strong> iklan, analitik, pelacak, maupun pustaka pihak
+ketiga yang mengirim data keluar perangkat.</p>
+
+<h2>6. Berbagi data</h2>
+<p>Aplikasi tidak menjual, menyewakan, atau membagikan data kepada pihak mana pun.
+Perpindahan data hanya terjadi bila pengguna sendiri melakukannya — misalnya membuat
+berkas cadangan lalu mengirimkannya, atau menyalakan sinkronisasi Google Drive.</p>
+
+<h2>7. Penyimpanan dan penghapusan</h2>
+<p>Data tersimpan dalam basis data lokal peramban aplikasi (IndexedDB) pada perangkat.
+Menghapus aplikasi akan <strong>menghapus seluruh data secara permanen dan tidak dapat
+dipulihkan</strong>. Buatlah cadangan sebelum menghapus aplikasi atau berpindah perangkat.</p>
+<p>Pengguna dapat menghapus data kapan saja melalui menu Pengaturan, atau seluruhnya
+dengan menghapus aplikasi.</p>
+
+<h2>8. Keamanan</h2>
+<p>Akses aplikasi dilindungi PIN. Karena data berada di perangkat, keamanannya bergantung
+pada keamanan perangkat itu sendiri. Kami menyarankan penguncian layar diaktifkan dan
+perangkat tidak dipakai bersama-sama.</p>
+<p>Perlu diketahui: berkas cadangan <strong>tidak terenkripsi</strong>. Simpanlah di tempat
+yang aman dan jangan dikirim melalui saluran terbuka.</p>
+
+<h2>9. Perubahan</h2>
+<p>Bila kebijakan ini berubah, versi terbaru akan diterbitkan di halaman ini disertai
+tanggal berlakunya.</p>
+
+<h2>10. Hubungi kami</h2>
+<p>Pertanyaan mengenai kebijakan ini dapat disampaikan ke:
+<strong>ahmadbsdev@gmail.com</strong></p>
+<p>Untuk pertanyaan mengenai data santri tertentu, silakan hubungi lembaga yang
+bersangkutan — merekalah pemegang dan pengendali data tersebut.</p>
+
+</section>
+
+<!-- ══════════════════ ENGLISH ══════════════════ -->
+<section id="en" dir="ltr" hidden>
+
+<div class="box">
+<p><strong>In short:</strong> All your data stays on your own device. We operate no server,
+we never receive your data, and we cannot access it. The app contains no ads and no trackers.</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p><strong>Mahad Al-Askar</strong> is developed and published by <strong>AhmadBS</strong>.
+This document explains how the app handles data.</p>
+
+<h2>2. Roles of developer and institution</h2>
+<p>This app is an administrative tool installed and run entirely on the user institution's
+own devices. The institution (Islamic boarding school, madrasah, or similar) that enters
+and stores student records acts as the <strong>Data Controller</strong> for those records.</p>
+<p>The developer <strong>never receives, stores, accesses, or processes</strong> student data
+in any form. There is no technical means to do so, because no server holds this app's data.</p>
+
+<h2>3. Data the app stores</h2>
+<p>The following is entered by users and stored <strong>on the device only</strong>:</p>
+<h3>Student records</h3>
+<ul>
+  <li>Name, student number, gender</li>
+  <li>Place and date of birth, address</li>
+  <li><strong>National identity number (NIK)</strong> — optional, entered only where the
+      institution requires it for official administration</li>
+  <li>Parent or guardian names and phone numbers</li>
+  <li>Student photographs, if uploaded</li>
+</ul>
+<h3>Activity and administrative records</h3>
+<ul>
+  <li>Qur'an memorisation progress, attendance, and guidance notes</li>
+  <li>Tuition invoices and payments, cash books, receipt photographs</li>
+  <li>Documents and files uploaded by the user</li>
+</ul>
+
+<div class="box warn">
+<p><strong>Children's data.</strong> Some data managed by this app concerns minors.
+The user institution is responsible for obtaining parental or guardian consent as required
+by applicable law, including Indonesia's Personal Data Protection Act, and for restricting
+access to that data — particularly national identity numbers — to authorised staff only.</p>
+</div>
+
+<h2>4. Device location</h2>
+<p>The app requests approximate location (<code>ACCESS_COARSE_LOCATION</code>) to calculate
+prayer times and the qibla direction. Location is used momentarily for that calculation and
+is <strong>not stored, not logged, and not transmitted anywhere</strong>. The permission may
+be denied; coordinates can be entered manually and every feature continues to work.</p>
+
+<h2>5. Network use</h2>
+<p>The app is designed to work without internet. Network access is used only for:</p>
+<ul>
+  <li><strong>Google Drive Sync</strong> — only if the user enables it. Data is copied to
+      the user's own Google Drive account, where Google's privacy policy applies.
+      The developer has no access to those files.</li>
+  <li><strong>Mushaf pages</strong> — Qur'an page images are fetched from a content delivery
+      service. These requests are read-only; no user data is sent.</li>
+</ul>
+<p>The app contains <strong>no</strong> advertising, analytics, tracking, or third-party
+libraries that transmit data off the device.</p>
+
+<h2>6. Data sharing</h2>
+<p>We do not sell, rent, or share data with anyone. Data leaves the device only when the
+user chooses to move it — for example by creating a backup file and sending it, or by
+enabling Google Drive sync.</p>
+
+<h2>7. Retention and deletion</h2>
+<p>Data is held in the app's local database (IndexedDB) on the device. Uninstalling the app
+<strong>permanently and irrecoverably deletes all data</strong>. Create a backup before
+uninstalling or changing devices.</p>
+<p>Users may delete data at any time from the Settings menu, or entirely by uninstalling.</p>
+
+<h2>8. Security</h2>
+<p>Access is protected by a PIN. Because data lives on the device, its security depends on
+the security of that device. We recommend enabling a screen lock and not sharing the device.</p>
+<p>Please note that backup files are <strong>not encrypted</strong>. Store them safely and
+do not send them over open channels.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the updated version will be published on this page with its
+effective date.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy: <strong>ahmadbsdev@gmail.com</strong></p>
+<p>For questions about a particular student's records, please contact the institution
+concerned — they hold and control that data.</p>
+
+</section>
+
+<!-- ══════════════════ ARABIC ══════════════════ -->
+<section id="ar" dir="rtl" lang="ar" hidden>
+
+<div class="box">
+<p><strong>باختصار:</strong> جميع بياناتك محفوظة داخل جهازك وحده. لا نملك خادمًا،
+ولا نستقبل بياناتك، ولا يمكننا الاطّلاع عليها. ولا يحتوي التطبيق على إعلانات
+ولا أدوات تتبّع.</p>
+</div>
+
+<h2>١. من نحن</h2>
+<p>تطبيق <strong>معهد العسكر</strong> طوّره ونشره <strong>AhmadBS</strong>.
+تبيّن هذه الوثيقة كيفية تعامل التطبيق مع البيانات.</p>
+
+<h2>٢. موقع المطوّر والمؤسسة</h2>
+<p>هذا التطبيق أداة إدارية تُثبَّت وتعمل بالكامل على أجهزة المؤسسة المستخدِمة.
+والمؤسسة (المعهد أو المدرسة أو ما شابههما) التي تُدخل بيانات الطلاب وتحفظها
+هي <strong>المتحكِّم في البيانات الشخصية</strong>.</p>
+<p>أما المطوّر فلا <strong>يستقبل هذه البيانات ولا يحفظها ولا يطّلع عليها ولا يعالجها</strong>
+بأي صورة، ولا يملك وسيلة تقنية لذلك، إذ لا يوجد خادم يحتفظ ببيانات هذا التطبيق.</p>
+
+<h2>٣. البيانات التي يحفظها التطبيق</h2>
+<p>يُدخل المستخدم البيانات الآتية وتُحفظ <strong>داخل الجهاز فقط</strong>:</p>
+<h3>بيانات الطلاب</h3>
+<ul>
+  <li>الاسم ورقم القيد والجنس</li>
+  <li>مكان الميلاد وتاريخه والعنوان</li>
+  <li><strong>رقم الهوية الوطنية</strong> — اختياري، يُدخَل عند حاجة المؤسسة إليه
+      في المعاملات الرسمية</li>
+  <li>أسماء الوالدين أو الوليّ وأرقام هواتفهم</li>
+  <li>صور الطلاب عند رفعها</li>
+</ul>
+<h3>بيانات النشاط والإدارة</h3>
+<ul>
+  <li>سجلّات الحفظ والحضور والمتابعة التربوية</li>
+  <li>فواتير الرسوم الشهرية ومدفوعاتها ودفاتر الصندوق وصور الإيصالات</li>
+  <li>المستندات والملفات التي يرفعها المستخدم</li>
+</ul>
+
+<div class="box warn">
+<p><strong>بيانات القاصرين.</strong> بعض ما يديره هذا التطبيق بيانات أطفال.
+وتقع على المؤسسة المستخدِمة مسؤولية الحصول على موافقة الوالدين أو الوليّ
+وفق الأنظمة المعمول بها، ومنها قانون حماية البيانات الشخصية، وقصر الاطّلاع
+على تلك البيانات — ولا سيّما رقم الهوية الوطنية — على الموظفين المخوَّلين وحدهم.</p>
+</div>
+
+<h2>٤. موقع الجهاز</h2>
+<p>يطلب التطبيق إذن الموقع التقريبي (<code>ACCESS_COARSE_LOCATION</code>) لحساب
+مواقيت الصلاة واتجاه القبلة. ويُستعمل الموقع لحظةَ الحساب فقط،
+<strong>ولا يُحفظ ولا يُسجَّل ولا يُرسَل إلى أي جهة</strong>. ويجوز رفض هذا الإذن؛
+إذ يمكن إدخال الإحداثيات يدويًا وتبقى جميع الوظائف عاملة.</p>
+
+<h2>٥. استعمال الشبكة</h2>
+<p>صُمِّم التطبيق للعمل دون إنترنت. ولا تُستعمل الشبكة إلا في:</p>
+<ul>
+  <li><strong>المزامنة مع Google Drive</strong> — فقط إذا فعّلها المستخدم بنفسه.
+      وتُنسخ البيانات إلى حسابه الخاص، وتسري عليها سياسة خصوصية Google.
+      ولا يملك المطوّر أي وصول إلى تلك الملفات.</li>
+  <li><strong>صفحات المصحف</strong> — تُجلب صور صفحات القرآن الكريم من خدمة توزيع
+      المحتوى، وهي طلبات قراءة فقط لا تُرسَل فيها أي بيانات للمستخدم.</li>
+</ul>
+<p>ولا يحتوي التطبيق على إعلانات ولا تحليلات ولا أدوات تتبّع ولا مكتبات خارجية
+تُرسل البيانات خارج الجهاز.</p>
+
+<h2>٦. مشاركة البيانات</h2>
+<p>لا نبيع البيانات ولا نؤجّرها ولا نشاركها مع أي جهة. ولا تخرج البيانات من الجهاز
+إلا باختيار المستخدم نفسه، كأن ينشئ ملف نسخة احتياطية فيرسله، أو يفعّل المزامنة.</p>
+
+<h2>٧. الحفظ والحذف</h2>
+<p>تُحفظ البيانات في قاعدة بيانات محلية داخل الجهاز. وإلغاء تثبيت التطبيق
+<strong>يحذف جميع البيانات حذفًا نهائيًا لا يمكن استرجاعه</strong>.
+فأنشئ نسخة احتياطية قبل إلغاء التثبيت أو تغيير الجهاز.</p>
+<p>وللمستخدم أن يحذف البيانات متى شاء من قائمة الإعدادات، أو كلَّها بإلغاء التثبيت.</p>
+
+<h2>٨. الأمان</h2>
+<p>يُحمى الدخول برمز سرّي. ولمّا كانت البيانات داخل الجهاز، فأمنها تابع لأمن الجهاز نفسه.
+ونوصي بتفعيل قفل الشاشة وعدم مشاركة الجهاز مع الآخرين.</p>
+<p>وينبغي التنبّه إلى أن ملفات النسخ الاحتياطي <strong>غير مشفَّرة</strong>؛
+فاحفظها في مكان آمن ولا ترسلها عبر قنوات مفتوحة.</p>
+
+<h2>٩. التعديلات</h2>
+<p>إذا طرأ تعديل على هذه السياسة نُشرت النسخة المحدَّثة في هذه الصفحة مع تاريخ سريانها.</p>
+
+<h2>١٠. التواصل</h2>
+<p>للاستفسار عن هذه السياسة: <strong>ahmadbsdev@gmail.com</strong></p>
+<p>وللاستفسار عن بيانات طالب بعينه، يُرجى مراجعة المؤسسة المعنية،
+فهي الجهة الحائزة لتلك البيانات والمتحكِّمة فيها.</p>
+
+</section>
+
+<footer id="ftr">
+  Mahad Al-Askar &middot; AhmadBS &middot; Versi 1.0.0
+</footer>
+
+</div>
+
+<script>
+  var T = {
+    id:{t:"Kebijakan Privasi", m:"Versi 1.0.0 · Berlaku 9 Agustus 2026", d:"ltr", l:"id"},
+    en:{t:"Privacy Policy",    m:"Version 1.0.0 · Effective 9 August 2026", d:"ltr", l:"en"},
+    ar:{t:"سياسة الخصوصية",    m:"الإصدار ١٫٠٫٠ · يسري من ٩ أغسطس ٢٠٢٦", d:"rtl", l:"ar"}
+  };
+  var tabs = document.querySelectorAll('nav button');
+  tabs.forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = b.dataset.l;
+      tabs.forEach(function(x){ x.setAttribute('aria-selected', x === b); });
+      ['id','en','ar'].forEach(function(s){
+        document.getElementById(s).hidden = (s !== k);
+      });
+      document.getElementById('ttl').textContent = T[k].t;
+      document.getElementById('mta').textContent = T[k].m;
+      document.documentElement.lang = T[k].l;
+      document.querySelector('header').dir = T[k].d;
+      window.scrollTo(0,0);
+    });
+  });
+</script>
+</body>
+</html>
